@@ -8,6 +8,12 @@ License:	MIT
 Group:		Development/Python
 BuildRequires:	python
 BuildRequires:  python%{pyver}dist(pip)
+BuildRequires:  python%{pyver}dist(setuptools)
+BuildRequires:  python%{pyver}dist(setuptools-scm)
+BuildRequires:  python%{pyver}dist(wheel)
+BuildRequires:  python%{pyver}dist(parse)
+BuildRequires:  python%{pyver}dist(six)
+
 BuildSystem:	python
 BuildArch:	noarch
 
